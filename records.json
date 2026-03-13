@@ -1,0 +1,172 @@
+[
+    {
+        "decision_id": "1120d49c-91ab-48c7-a080-70296fbae01d",
+        "execution_record": {
+            "decision_id": "1120d49c-91ab-48c7-a080-70296fbae01d",
+            "input": {
+                "credit_score": 580,
+                "income": 90275,
+                "loan_amount": 5574,
+                "employment_years": 5,
+                "existing_debt": 4132
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:00:17.994004"
+        },
+        "hash": "8f176234036ccfe54658ef96afdf11353eee55b0989a8f982d6ec203f702a508"
+    },
+    {
+        "decision_id": "af6ce1be-65ab-4ce4-ad5d-e2796182ee54",
+        "execution_record": {
+            "decision_id": "af6ce1be-65ab-4ce4-ad5d-e2796182ee54",
+            "input": {
+                "credit_score": 694,
+                "income": 83413,
+                "loan_amount": 21390,
+                "employment_years": 0,
+                "existing_debt": 19645
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:02:46.059122"
+        },
+        "hash": "c5eace0be538fb1dfad2499b0558747c009256bf2fc07e17770da1e22f26b7ac"
+    },
+    {
+        "decision_id": "a4db778a-c819-4e02-aeaf-88d0511d8379",
+        "execution_record": {
+            "decision_id": "a4db778a-c819-4e02-aeaf-88d0511d8379",
+            "input": {
+                "credit_score": 678,
+                "income": 49042,
+                "loan_amount": 9264,
+                "employment_years": 8,
+                "existing_debt": 12448
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:08:20.506127"
+        },
+        "hash": "535eb8124594360e2a0e7b9d7c330580e23eb20c23a93cc7955cb197fe1dc277"
+    },
+    {
+        "decision_id": "142f3a22-ffdc-4ed7-a882-6b2c62684686",
+        "execution_record": {
+            "decision_id": "142f3a22-ffdc-4ed7-a882-6b2c62684686",
+            "input": {
+                "credit_score": 502,
+                "income": 74631,
+                "loan_amount": 6288,
+                "employment_years": 6,
+                "existing_debt": 6376
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:08:20.510413"
+        },
+        "hash": "8caa74e59be2430e2e44e3320c10cc465050f9475b5ab6c077dcb415d2b82878"
+    },
+    {
+        "decision_id": "32bc75d2-2840-4316-9d4e-0469609afe13",
+        "execution_record": {
+            "decision_id": "32bc75d2-2840-4316-9d4e-0469609afe13",
+            "input": {
+                "credit_score": 796,
+                "income": 22653,
+                "loan_amount": 34272,
+                "employment_years": 5,
+                "existing_debt": 16527
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:08:20.536940"
+        },
+        "hash": "6f3a633c8ab267f1e02d0b3afae940336ae3e3bdb4859a3454d83ff01d3b103f"
+    },
+    {
+        "decision_id": "fa79feab-f847-4f09-8869-5582e6b03b00",
+        "execution_record": {
+            "decision_id": "fa79feab-f847-4f09-8869-5582e6b03b00",
+            "input": {
+                "credit_score": 796,
+                "income": 22653,
+                "loan_amount": 34272,
+                "employment_years": 5,
+                "existing_debt": 16527
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:08:20.561358"
+        },
+        "hash": "32d7038a9abaf78c36ff5ae3b67e0f5890cc7dde169e803f72b0d8b1703b5e9b"
+    },
+    {
+        "decision_id": "8c0d2afc-ef08-4086-a0fa-8c8dc14d3805",
+        "execution_record": {
+            "decision_id": "8c0d2afc-ef08-4086-a0fa-8c8dc14d3805",
+            "input": {
+                "credit_score": 755,
+                "income": 24584,
+                "loan_amount": 6185,
+                "employment_years": 0,
+                "existing_debt": 17800
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:10:10.341784"
+        },
+        "hash": "910d5af599863d71acb4fe358299e0a276f2a245d4448bfd799f43b6ef2756d6"
+    },
+    {
+        "decision_id": "a776e704-1b8a-4864-af2f-635152a9b530",
+        "execution_record": {
+            "decision_id": "a776e704-1b8a-4864-af2f-635152a9b530",
+            "input": {
+                "credit_score": 585,
+                "income": 66063,
+                "loan_amount": 32531,
+                "employment_years": 9,
+                "existing_debt": 15949
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:10:10.343273"
+        },
+        "hash": "8ef1c308b1d54cbb9e9d2f551ac2fb852a484f99d5ea3ed9f75a712856e04a31"
+    },
+    {
+        "decision_id": "e7219a7f-d4c8-4b69-95f1-1987f73a256f",
+        "execution_record": {
+            "decision_id": "e7219a7f-d4c8-4b69-95f1-1987f73a256f",
+            "input": {
+                "credit_score": 523,
+                "income": 61796,
+                "loan_amount": 27245,
+                "employment_years": 10,
+                "existing_debt": 4574
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:10:10.376391"
+        },
+        "hash": "e4e4b4a6aa406daf1e592537df2e3fd39762cc1a6e1a68a648cc925ac4422b1a"
+    },
+    {
+        "decision_id": "87fba395-01b2-464f-a143-3994169d108b",
+        "execution_record": {
+            "decision_id": "87fba395-01b2-464f-a143-3994169d108b",
+            "input": {
+                "credit_score": 523,
+                "income": 61796,
+                "loan_amount": 27245,
+                "employment_years": 10,
+                "existing_debt": 4574
+            },
+            "model_version": "LoanModel_v1",
+            "decision": "Rejected",
+            "timestamp": "2026-03-13T08:10:10.402934"
+        },
+        "hash": "e4d4b9275d963501a815e22bcd083147357bca9f9da30f2a54a0c31d6dfa7dc8"
+    }
+]
